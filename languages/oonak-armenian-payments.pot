@@ -1,0 +1,2444 @@
+# Copyright (C) 2026 Oonak
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17T00:33:27+00:00\n"
+"Project-Id-Version: Oonak Armenian Payments 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oonak-armenian-payments\n"
+"X-Domain: oonak-armenian-payments\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: oonak-armenian-payments.php:3
+#: includes/admin/class-admin-menu.php:40
+#: includes/admin/class-admin-menu.php:122
+#: includes/admin/class-order-metabox.php:56
+msgid "Oonak Armenian Payments"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: oonak-armenian-payments.php:4
+msgid "https://oonatools.oonak.ai"
+msgstr ""
+
+#. Description of the plugin
+#: oonak-armenian-payments.php:5
+msgid "Universal Armenian payment gateways suite for WooCommerce — ACBA Bank (WAY4), Ameriabank (vPOS 3.1), Inecobank (PG), AraratBank, Converse Bank, ArmEconomBank, Idram, Telcell Wallet, and FastShift, with modular architecture for more. Supports HPOS, Cart & Checkout Blocks, Pre-Authorization/Capture, Refunds, and HDM.TAX."
+msgstr ""
+
+#. Author of the plugin
+#: oonak-armenian-payments.php:10
+msgid "Oonak"
+msgstr ""
+
+#. Author URI of the plugin
+#: oonak-armenian-payments.php:11
+msgid "https://oonak.ai"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:40
+msgid "Oonak Payments"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:60
+msgid "Capturing pre-authorization…"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:61
+msgid "Capture this pre-authorized payment now? The held funds will be settled to your merchant account."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:62
+msgid "Checking payment status…"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:63
+msgid "Checking outbound server IP…"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:64
+msgid "Copied!"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:65
+#: includes/admin/class-admin-menu.php:263
+msgid "Copy"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:66
+msgid "Request failed. Please try again."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:74
+msgid "You do not have permission to manage these settings."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:101
+#: includes/admin/class-ajax-handler.php:128
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:105
+msgid "Payment Gateways"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:106
+msgid "Transactions"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:107
+msgid "Global Settings"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:108
+#: includes/class-plugin.php:164
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:122
+msgid "Universal Armenian payment gateways suite for WooCommerce — individual branding, unified transaction ledger, HPOS & Checkout Blocks ready."
+msgstr ""
+
+#. translators: %d: total payment gateways count.
+#: includes/admin/class-admin-menu.php:122
+#, php-format
+msgid "%d Gateways"
+msgstr ""
+
+#. translators: %d: total payment gateways count.
+#: includes/admin/class-admin-menu.php:122
+#, php-format
+msgid "%d Enabled"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:171
+msgid "Coming Soon"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:174
+msgid "Active"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:176
+msgid "Configured (Disabled)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:178
+msgid "Setup Required"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:197
+msgid "Configure Gateway"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:199
+msgid "Modular provider slot ready — will be activated in an upcoming update."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:210
+msgid "Search Order, RRN, INT_REF, Auth"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:219
+msgid "Global settings saved."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:224
+msgid "Debug Logging"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:224
+msgid "Enable verbose credential-masked logging to WooCommerce -> Status -> Logs (source: oonak-armenian-payments)."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:225
+msgid "Checkout Branding"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:225
+msgid "Show individual bank / wallet logos at WooCommerce Checkout (Classic & Blocks)."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:225
+msgid "Show payment network badges (ArCa, Visa, Mastercard) next to card gateways."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:226
+msgid "HDM.TAX Fiscal Integration"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:226
+msgid "Automatically map Oonak Armenian Payments gateways to their fiscal tender type (e.g. card) in HDM.TAX unless overridden."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:227
+msgid "HTTP Timeout (seconds)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:227
+msgid "Timeout for server-to-server requests (Capture, Refund, Status checks). Recommended: 30 seconds."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:228
+msgid "Uninstall Cleanup"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:228
+msgid "Delete all Oonak Armenian Payments settings and drop the custom transactions table when the plugin is uninstalled."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:230
+msgid "Save Settings"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:241
+msgid "Server Outbound IP (Bank Whitelisting)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:241
+msgid "ACBA Bank WAY4 requires your server's public outbound IP address to be whitelisted before test or live transactions (including server-to-server Capture & Refund) are accepted."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:241
+msgid "Detect Server Outbound IP"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:241
+msgid "Current Server UTC Clock:"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:241
+msgid "WAY4 rejects TIMESTAMP values drifting more than 1 hour from UTC."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:241
+msgid "Environment & Compatibility"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:243
+msgid "Plugin Version"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:244
+msgid "PHP Version"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:245
+msgid "WordPress Version"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:246
+msgid "WooCommerce Version"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:247
+msgid "SSL / HTTPS Site URL"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:247
+msgid "Yes (HTTPS)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:247
+msgid "Warning: Not HTTPS"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:248
+msgid "HMAC-SHA1 / SHA256"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:248
+msgid "Available"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:248
+msgid "Missing!"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:249
+msgid "WooCommerce HPOS"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:249
+msgid "Enabled (Compatible)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:249
+msgid "Legacy Posts Storage (Compatible)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:250
+msgid "Checkout Blocks"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:250
+msgid "Registered & Compatible"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:250
+msgid "Classic Checkout"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:251
+msgid "Transactions Table"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:251
+msgid "Missing (Deactivate & Reactivate plugin)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:252
+msgid "HDM.TAX Fiscal Plugin"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:252
+msgid "Detected (Auto-Bridge Active)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:252
+msgid "Not installed"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:256
+msgid "Active Gateway Callback & Return URLs"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:256
+msgid "Provide the Server Callback URL (if requested by the bank) and ensure your firewall/WAF allows POST requests from the bank processing center."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:256
+msgid "Gateway"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:256
+msgid "Server Callback URL (Webhook)"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:256
+msgid "Customer Return URL (BACKREF)"
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:44
+msgid "Insufficient permissions to capture payments."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:52
+#: includes/admin/class-ajax-handler.php:97
+msgid "Invalid order ID."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:57
+#: includes/admin/class-ajax-handler.php:102
+#: includes/woocommerce/class-abstract-gateway.php:353
+#: includes/woocommerce/class-abstract-gateway.php:642
+#: includes/woocommerce/class-abstract-gateway.php:849
+#: includes/woocommerce/class-abstract-gateway.php:959
+msgid "Order not found."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:64
+#: includes/admin/class-ajax-handler.php:107
+msgid "Payment gateway is not an active Oonak Armenian Payments gateway."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:72
+msgid "Pre-authorization captured successfully."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:81
+msgid "Capture failed."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:92
+msgid "Insufficient permissions to check payment status."
+msgstr ""
+
+#. translators: %s: payment status slug.
+#: includes/admin/class-ajax-handler.php:116
+#, php-format
+msgid "Status: %s"
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:121
+msgid "Status check failed."
+msgstr ""
+
+#: includes/admin/class-ajax-handler.php:171
+msgid "Could not determine outbound IP automatically. Please check with your hosting provider or run \"curl -4 https://icanhazip.com\" on your server."
+msgstr ""
+
+#: includes/admin/class-order-columns.php:40
+#: includes/admin/class-order-columns.php:46
+msgid "Oonak Payment"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:92
+msgid "State"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:94
+msgid "Gateway ORDER"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:96
+msgid "RRN"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:98
+msgid "INT_REF"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:100
+msgid "Approval Code"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:102
+msgid "Card"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:104
+msgid "Bank Code"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:107
+msgid "Funds are currently held (Pre-Authorization). Capture to settle funds to your merchant account."
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:107
+msgid "Capture Pre-Authorization"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:110
+msgid "Check Payment Status"
+msgstr ""
+
+#: includes/admin/class-order-metabox.php:113
+msgid "Ledger Activity"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:40
+msgid "ID"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:41
+msgid "WC Order"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:42
+msgid "Provider"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:43
+msgid "Operation"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:44
+msgid "Amount"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:45
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:46
+msgid "Gateway Order / Refs"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:47
+msgid "Bank Response"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:48
+msgid "Date (UTC)"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:86
+msgid "All Providers"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:91
+msgid "Pending"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:92
+msgid "Authorized (Hold)"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:93
+#: includes/woocommerce/class-abstract-gateway.php:158
+msgid "Completed"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:94
+msgid "Failed"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:95
+msgid "Amount / Currency Mismatch"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:96
+msgid "Cancelled"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:97
+msgid "Refunded"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:98
+msgid "Partially Refunded"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:100
+msgid "All Statuses"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:103
+msgid "All Environments"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:103
+msgid "Live"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:103
+#: includes/woocommerce/class-abstract-gateway.php:119
+msgid "Test / Sandbox"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:104
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:109
+msgid "No Oonak Armenian Payments transactions recorded yet."
+msgstr ""
+
+#: includes/admin/class-transactions-list-table.php:130
+msgid "Refunded:"
+msgstr ""
+
+#: includes/class-plugin.php:163
+msgid "Gateways"
+msgstr ""
+
+#: includes/class-plugin.php:172
+msgid "Oonak Armenian Payments requires WooCommerce 7.0 or newer to be installed and active."
+msgstr ""
+
+#: includes/data/class-transaction-result.php:106
+msgid "This operation is not supported by the selected payment provider."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:18
+msgid "Transaction successfully completed"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:19
+msgid "Duplicate transaction detected"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:20
+msgid "Transaction declined"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:21
+msgid "Transaction processing error"
+msgstr ""
+
+#. translators: %s: WAY4 ACTION code.
+#: includes/providers/acba-way4/class-acba-way4-errors.php:27
+#, php-format
+msgid "Unknown gateway action (%s)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:34
+msgid "Approved"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:35
+msgid "Refer to card issuer"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:36
+msgid "Invalid merchant"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:37
+msgid "Pick up card"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:38
+msgid "Do not honor (declined by card issuer)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:39
+msgid "Invalid transaction"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:40
+msgid "Invalid amount"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:41
+msgid "Invalid card number"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:42
+msgid "No such issuer"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:43
+msgid "Format error"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:44
+#: includes/providers/acba-way4/class-acba-way4-errors.php:48
+msgid "Expired card"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:45
+msgid "Lost card"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:46
+msgid "Stolen card"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:47
+msgid "Insufficient funds"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:49
+msgid "Incorrect PIN"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:50
+msgid "Transaction not permitted to cardholder"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:51
+msgid "Transaction not permitted to terminal"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:52
+msgid "Suspected fraud"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:53
+msgid "Exceeds withdrawal amount limit"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:54
+msgid "Restricted card"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:55
+msgid "Security violation"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:56
+msgid "Activity count limit exceeded"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:57
+msgid "PIN entry tries exceeded"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:58
+msgid "Incorrect CVV / CVC2"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:59
+msgid "No reason to decline"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:60
+msgid "Cryptographic failure"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:61
+msgid "Authentication failed (3-D Secure)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:62
+msgid "Issuer or switch is inoperative"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:63
+msgid "Duplicate transmission"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:64
+msgid "System malfunction"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:65
+msgid "Mandatory request field is missing"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:66
+msgid "Bad CGI request"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:67
+msgid "No or invalid response received"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:68
+msgid "Server is not responding"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:69
+msgid "Connection failed"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:70
+msgid "Configuration error"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:71
+msgid "Invalid gateway response"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:72
+msgid "Error in the AMOUNT field"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:73
+msgid "Error in the CURRENCY field"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:74
+msgid "Error in the ORDER field"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:75
+msgid "Error in the DESC field"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:76
+msgid "Error in the RRN field"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:77
+msgid "Error in the INT_REF field"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:78
+msgid "Access denied (IP or terminal not allowed)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:79
+msgid "Authentication failed (invalid P_SIGN / MAC)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:80
+msgid "Expired transaction (TIMESTAMP > 1 hour difference)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:81
+msgid "Duplicate transaction"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:82
+msgid "Invalid terminal"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:83
+msgid "Invalid merchant ID"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-errors.php:84
+msgid "Invalid TRTYPE"
+msgstr ""
+
+#. translators: %s: WAY4 RC response code.
+#: includes/providers/acba-way4/class-acba-way4-errors.php:94
+#, php-format
+msgid "Gateway response code %s"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:49
+msgid "ACBA Bank (WAY4)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:50
+msgid "Bank Card (ACBA Bank)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:51
+msgid "Pay securely with ArCa, Visa, Mastercard, or American Express via ACBA Bank WAY4 e-Gateway."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:52
+msgid "Accept ArCa, Visa, Mastercard, and American Express online payments through ACBA Bank's own WAY4 e-Commerce Gateway (CGI 3.5.3). Supports Direct Purchase, Pre-Authorization & Capture (TRTYPE 21), Reversals/Refunds (TRTYPE 24), and EMV 3-D Secure v2."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:68
+msgid "Test / Sandbox Credentials (ACBA WAY4)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:70
+msgid "Enter the test credentials provided by ACBA Bank. Remember to share your server outbound IP with ACBA Bank for whitelisting (see WooCommerce → Oonak Payments → Diagnostics)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:73
+msgid "Test CGI URL"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:78
+msgid "ACBA WAY4 test CGI endpoint URL (typically https://mpi-test.acba.am:8443/cgi-bin/cgi_link)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:81
+msgid "Test Merchant ID (MERCHANT)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:85
+msgid "Merchant ID assigned by ACBA Bank (up to 15 characters)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:88
+msgid "Test Terminal ID (TERMINAL)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:92
+msgid "8-character Terminal ID assigned by ACBA Bank."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:95
+msgid "Test Merchant Password / MAC Key"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:99
+msgid "Secret signing key (merchantpass) issued by ACBA Bank for P_SIGN MAC calculation. Leave blank after saving to keep existing value."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:102
+msgid "Live / Production Credentials (ACBA WAY4)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:104
+msgid "Used when Environment is switched to Live. Can also be supplied via wp-config.php constants (OONAK_AP_ACBA_WAY4_LIVE_MERCHANT_ID, etc.)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:107
+msgid "Live CGI URL"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:112
+msgid "Production ACBA WAY4 CGI endpoint URL provided by the bank upon go-live."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:115
+msgid "Live Merchant ID (MERCHANT)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:119
+msgid "Production Merchant ID assigned by ACBA Bank."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:122
+msgid "Live Terminal ID (TERMINAL)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:126
+msgid "Production 8-character Terminal ID assigned by ACBA Bank."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:129
+msgid "Live Merchant Password / MAC Key"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:133
+msgid "Production secret signing key (merchantpass) issued by ACBA Bank."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:136
+msgid "WAY4 Protocol & Merchant Options"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:138
+msgid "Fine-tune transaction flow, MAC signing parameters, and merchant metadata sent to WAY4."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:141
+msgid "Transaction Mode"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:145
+msgid "Direct Purchase (TRTYPE=1) charges immediately. Pre-Authorization (TRTYPE=0) holds funds until captured via Sales Completion (TRTYPE=21)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:147
+msgid "Direct Purchase / Immediate Sale (TRTYPE = 1)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:148
+msgid "Pre-Authorization Hold + Capture (TRTYPE = 0 → 21)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:152
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:175
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:161
+#: includes/providers/ineco/class-ineco-provider.php:152
+msgid "Auto-Capture Pre-Auth On Status"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:156
+msgid "Only applies when Transaction Mode is Pre-Authorization. Automatically sends TRTYPE=21 Sales Completion when an order moves to the chosen status."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:158
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:181
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:167
+#: includes/providers/ineco/class-ineco-provider.php:158
+msgid "Manual capture only (from Order Metabox)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:159
+msgid "Automatically capture when status becomes Processing"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:160
+msgid "Automatically capture when status becomes Completed"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:164
+msgid "MAC Algorithm (P_SIGN)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:168
+msgid "OpenWay WAY4 default is HMAC-SHA1. Switch only if ACBA Bank configured a different algorithm for your terminal."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:170
+msgid "HMAC-SHA1 (WAY4 Default)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:171
+msgid "HMAC-SHA256"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:172
+msgid "HMAC-SHA512"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:176
+msgid "Secret Key Encoding"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:180
+msgid "Auto decodes hex strings (32+ hex chars) to binary bytes and uses alphanumeric merchantpass values as raw ASCII bytes."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:182
+msgid "Auto-detect (Recommended)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:183
+msgid "Raw ASCII / UTF-8 Password (merchantpass)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:184
+msgid "Hexadecimal Secret Key (hex2bin)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:188
+msgid "Merchant Name (MERCH_NAME)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:193
+msgid "Recognizable store name displayed on the bank payment page (max 50 characters). Defaults to WordPress site title."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:196
+msgid "Merchant URL (MERCH_URL)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:201
+msgid "Primary merchant website URL (max 250 characters). Defaults to WordPress Home URL."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:204
+msgid "Notification Email (EMAIL)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:209
+msgid "Optional email address where WAY4 can send backup transaction result notifications (max 80 chars)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:212
+msgid "Store Country Code (COUNTRY)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:216
+msgid "2-letter ISO country code (AM for Armenia). Leave empty to omit."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:219
+msgid "Merchant GMT Offset (MERCH_GMT)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:223
+msgid "Merchant UTC/GMT timezone offset (e.g. +4 for Yerevan / Armenia). Leave empty to omit."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:226
+msgid "EMV 3-D Secure v2 (M_INFO)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:228
+msgid "Send Base64-encoded browser & billing metadata in M_INFO (Spec Section 3.3)"
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:231
+msgid "Improves 3-D Secure v2 frictionless authentication rates with issuing banks."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:263
+msgid "ACBA Bank WAY4 credentials are incomplete for the selected environment."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:265
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:281
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:215
+#: includes/providers/ineco/class-ineco-provider.php:229
+msgid "Payment amount must be greater than zero."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:334
+#: includes/providers/acba-way4/class-acba-way4-provider.php:382
+msgid "ACBA Bank WAY4 credentials are not configured."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:337
+msgid "Missing required WAY4 callback parameters (ORDER / ACTION)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:348
+msgid "Terminal ID mismatch in ACBA WAY4 response."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:362
+msgid "Invalid ACBA WAY4 cryptographic signature (P_SIGN)."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:372
+msgid "ACBA WAY4 CGI 3.5.3 delivers transaction results via signed BACKREF/HTTP callback rather than a polling status endpoint."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:394
+msgid "Cannot complete/reverse transaction: missing ORDER, RRN, or INT_REF from original authorization."
+msgstr ""
+
+#. translators: %s: HTTP transport error message.
+#: includes/providers/acba-way4/class-acba-way4-provider.php:426
+#, php-format
+msgid "Could not reach ACBA WAY4 gateway: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/providers/acba-way4/class-acba-way4-provider.php:439
+#, php-format
+msgid "Unexpected response from ACBA WAY4 gateway (HTTP %d). Check Oonak Payments logs."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:447
+msgid "Missing P_SIGN signature in ACBA WAY4 backoffice response."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:452
+msgid "Invalid P_SIGN signature in ACBA WAY4 backoffice response."
+msgstr ""
+
+#: includes/providers/acba-way4/class-acba-way4-provider.php:455
+msgid "ORDER mismatch in ACBA WAY4 backoffice response."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:65
+msgid "Ameriabank (vPOS 3.1)"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:66
+msgid "Bank Card (Ameriabank)"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:67
+msgid "Pay securely with ArCa, Visa, or Mastercard via Ameriabank vPOS 3.1."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:68
+msgid "Ameriabank vPOS 3.1 REST gateway (ArCa, Visa, Mastercard) supporting InitPayment, authoritative GetPaymentDetails verification, Pre-Auth ConfirmPayment, CancelPayment, and partial/full RefundPayment."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:84
+msgid "Test / Sandbox Credentials (Ameriabank vPOS)"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:86
+msgid "Enter the vPOS 3.1 test credentials provided by Ameriabank. If Ameriabank assigned a specific numeric test OrderID range (e.g., 2800000–2899999), set Test OrderID Offset below."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:89
+msgid "Test vPOS Base URL"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:94
+msgid "Base URL without trailing slash (default: https://servicestest.ameriabank.am/VPOS)."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:97
+msgid "Test ClientID"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:101
+msgid "Merchant ClientID UUID issued by Ameriabank for sandbox testing."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:104
+msgid "Test Username"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:108
+msgid "Test vPOS API Username."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:111
+msgid "Test Password"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:115
+msgid "Test vPOS API Password. Leave blank after saving to keep existing secret."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:118
+msgid "Test OrderID Offset"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:122
+msgid "Optional starting integer assigned by Ameriabank for sandbox OrderIDs (e.g., 2800000). Added to a unique 32-bit integer derived from the WooCommerce order."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:125
+msgid "Live / Production Credentials (Ameriabank vPOS)"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:127
+msgid "Used when Environment is switched to Live. Can also be supplied via wp-config.php constants (OONAK_AP_AMERIA_VPOS_LIVE_CLIENT_ID, etc.)."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:130
+msgid "Live vPOS Base URL"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:135
+msgid "Production base URL (default: https://services.ameriabank.am/VPOS)."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:138
+msgid "Live ClientID"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:142
+msgid "Production Merchant ClientID UUID."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:145
+msgid "Live Username"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:149
+msgid "Production vPOS API Username."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:152
+msgid "Live Password"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:156
+msgid "Production vPOS API Password."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:159
+msgid "vPOS 3.1 Protocol Options"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:161
+msgid "Session timeout, pre-authorization auto-capture, and TLS verification settings."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:164
+msgid "Payment Session Timeout (seconds)"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:168
+msgid "Ameriabank vPOS session duration in seconds (max 1200 = 20 minutes)."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:179
+msgid "If your Ameriabank merchant account uses two-stage Pre-Authorization, optionally auto-call ConfirmPayment when order status changes."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:182
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:168
+#: includes/providers/ineco/class-ineco-provider.php:159
+msgid "When order becomes Processing"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:183
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:169
+#: includes/providers/ineco/class-ineco-provider.php:160
+msgid "When order becomes Completed"
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:265
+msgid "Ameriabank vPOS credentials are incomplete. Please check gateway settings."
+msgstr ""
+
+#. translators: %s: ISO 4217 currency code.
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:274
+#, php-format
+msgid "Currency %s is not supported by Ameriabank vPOS."
+msgstr ""
+
+#. translators: 1: Ameriabank response code, 2: Ameriabank response message.
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:319
+#, php-format
+msgid "Ameriabank InitPayment failed (code %1$s): %2$s"
+msgstr ""
+
+#. translators: %s: Ameriabank response code.
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:322
+#, php-format
+msgid "Ameriabank InitPayment failed with response code %s."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:362
+msgid "Ameriabank vPOS credentials are not configured."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:380
+msgid "Missing Ameriabank PaymentID in return payload."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:394
+msgid "Invalid Ameriabank Opaque verification token."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:413
+msgid "Cannot capture: missing Ameriabank PaymentID (INT_REF)."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:467
+msgid "Cannot refund: missing Ameriabank PaymentID (INT_REF)."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:587
+msgid "Missing Ameriabank PaymentID for status lookup."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:630
+msgid "Ameriabank GetPaymentDetails returned an incomplete status response."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:675
+msgid "Ameriabank vPOS credentials are incomplete."
+msgstr ""
+
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:712
+msgid "Invalid Ameriabank Opaque verification token in payment details."
+msgstr ""
+
+#. translators: %s: HTTP transport error message.
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:757
+#, php-format
+msgid "Could not connect to Ameriabank vPOS: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/providers/ameria-vpos/class-ameria-vpos-provider.php:778
+#, php-format
+msgid "Unexpected Ameriabank vPOS response (HTTP %d)."
+msgstr ""
+
+#: includes/providers/araratbank/class-araratbank-provider.php:27
+msgid "AraratBank (vPOS / IPay)"
+msgstr ""
+
+#: includes/providers/araratbank/class-araratbank-provider.php:28
+msgid "Bank Card (AraratBank)"
+msgstr ""
+
+#: includes/providers/araratbank/class-araratbank-provider.php:29
+msgid "Pay securely with ArCa, Visa, or Mastercard via AraratBank."
+msgstr ""
+
+#: includes/providers/araratbank/class-araratbank-provider.php:30
+msgid "AraratBank BPC IPay 1.55.1.0 gateway supporting one-phase sale, two-phase pre-authorization & capture (deposit.do), reversals (reverse.do), refunds (refund.do), 3DS2, and multi-currency terminals."
+msgstr ""
+
+#. translators: %s: bank provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:53
+#, php-format
+msgid "Test / Sandbox Credentials (%s)"
+msgstr ""
+
+#. translators: %s: bank provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:56
+#, php-format
+msgid "Enter your BPC IPay test userName and password issued by %s."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:59
+#: includes/providers/ineco/class-ineco-provider.php:87
+msgid "Test REST Base URL"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:64
+msgid "BPC IPay test REST endpoint without trailing slash."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:67
+msgid "Test API Username (AMD / Default)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:71
+msgid "Test merchant API login (e.g., merchant_api)."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:74
+msgid "Test API Password (AMD / Default)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:78
+#: includes/providers/ineco/class-ineco-provider.php:106
+msgid "Test merchant API password. Leave blank after saving to keep existing secret."
+msgstr ""
+
+#. translators: %s: bank provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:82
+#, php-format
+msgid "Live / Production Credentials (%s)"
+msgstr ""
+
+#. translators: %1$s: uppercase provider slug used in wp-config.php constant names.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:85
+#, php-format
+msgid "Used when Environment is Live. Supports wp-config.php constants (OONAK_AP_%1$s_LIVE_USERNAME, OONAK_AP_%1$s_LIVE_PASSWORD)."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:88
+#: includes/providers/ineco/class-ineco-provider.php:114
+msgid "Live REST Base URL"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:93
+msgid "Production BPC IPay REST endpoint without trailing slash."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:96
+msgid "Live API Username (AMD / Default)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:100
+#: includes/providers/ineco/class-ineco-provider.php:126
+msgid "Production merchant API login."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:103
+msgid "Live API Password (AMD / Default)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:107
+#: includes/providers/ineco/class-ineco-provider.php:133
+msgid "Production merchant API password."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:110
+msgid "Multi-Currency Accounts (Optional)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:112
+msgid "If the bank issued separate IPay logins for USD, EUR, or RUB terminals, enter them here. Leave blank to use the primary credentials."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:115
+msgid "USD API Username (Live)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:120
+msgid "USD API Password (Live)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:125
+msgid "EUR API Username (Live)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:130
+msgid "EUR API Password (Live)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:135
+msgid "RUB API Username (Live)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:140
+msgid "RUB API Password (Live)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:145
+msgid "BPC IPay Protocol Options"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:147
+msgid "One-phase vs two-phase pre-authorization, 3DS2 enforcement, and session timeout."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:150
+#: includes/providers/ineco/class-ineco-provider.php:141
+msgid "Payment Phase Mode"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:154
+msgid "One-phase (register.do) charges immediately. Two-phase (registerPreAuth.do) holds funds until captured via deposit.do or voided via reverse.do."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:156
+#: includes/providers/ineco/class-ineco-provider.php:147
+msgid "One-Phase Direct Sale (register.do)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:157
+#: includes/providers/ineco/class-ineco-provider.php:148
+msgid "Two-Phase Pre-Authorization (registerPreAuth.do)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:165
+msgid "Optionally auto-call deposit.do on order status change when using Pre-Authorization."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:173
+msgid "Force 3-D Secure v2"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:175
+msgid "Send jsonParams={\"FORCE_3DS2\":\"true\"} on order registration (recommended)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:179
+#: includes/providers/ineco/class-ineco-provider.php:175
+msgid "Session Timeout (seconds)"
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:183
+#: includes/providers/ineco/class-ineco-provider.php:179
+msgid "Payment page expiration in seconds (sessionTimeoutSecs)."
+msgstr ""
+
+#. translators: %s: bank provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:207
+#, php-format
+msgid "%s credentials are incomplete. Please check gateway settings."
+msgstr ""
+
+#. translators: 1: ISO 4217 currency code, 2: payment provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:212
+#: includes/woocommerce/class-abstract-gateway.php:274
+#, php-format
+msgid "Currency %1$s is not supported by %2$s."
+msgstr ""
+
+#. translators: 1: bank provider name, 2: gateway error message.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:248
+#, php-format
+msgid "%1$s order registration failed: %2$s"
+msgstr ""
+
+#. translators: %s: bank provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:281
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:507
+#, php-format
+msgid "%s credentials are incomplete."
+msgstr ""
+
+#. translators: %s: bank provider name.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:298
+#, php-format
+msgid "Missing %s IPay orderId in return payload."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:313
+msgid "Cannot capture: missing IPay orderId (INT_REF)."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:366
+msgid "Cannot refund: missing IPay orderId (INT_REF)."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:417
+msgid "Missing IPay orderId or orderNumber for status lookup."
+msgstr ""
+
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:466
+msgid "BPC IPay status response did not include an orderStatus field."
+msgstr ""
+
+#. translators: 1: bank provider name, 2: HTTP transport error message.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:566
+#, php-format
+msgid "Could not connect to %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: bank provider name, 2: HTTP status code.
+#: includes/providers/arca-ipay/class-abstract-arca-ipay-provider.php:585
+#, php-format
+msgid "Unexpected %1$s response (HTTP %2$d)."
+msgstr ""
+
+#: includes/providers/armeconombank/class-armeconombank-provider.php:27
+msgid "ArmEconomBank (AEB vPOS)"
+msgstr ""
+
+#: includes/providers/armeconombank/class-armeconombank-provider.php:28
+msgid "Bank Card (ArmEconomBank)"
+msgstr ""
+
+#: includes/providers/armeconombank/class-armeconombank-provider.php:29
+msgid "Pay securely with ArCa, Visa, or Mastercard via ArmEconomBank."
+msgstr ""
+
+#: includes/providers/armeconombank/class-armeconombank-provider.php:30
+msgid "ArmEconomBank (AEB) BPC IPay gateway supporting one-phase sale, two-phase pre-authorization & capture, reversals, refunds, 3DS2, and multi-currency terminals."
+msgstr ""
+
+#: includes/providers/conversebank/class-conversebank-provider.php:27
+msgid "Converse Bank (vPOS / IPay)"
+msgstr ""
+
+#: includes/providers/conversebank/class-conversebank-provider.php:28
+msgid "Bank Card (Converse Bank)"
+msgstr ""
+
+#: includes/providers/conversebank/class-conversebank-provider.php:29
+msgid "Pay securely with ArCa, Visa, or Mastercard via Converse Bank."
+msgstr ""
+
+#: includes/providers/conversebank/class-conversebank-provider.php:30
+msgid "Converse Bank BPC IPay gateway supporting one-phase sale, two-phase pre-authorization & capture, reversals, refunds, 3DS2, and multi-currency terminals."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:47
+msgid "FastShift Wallet"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:48
+msgid "FastShift"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:49
+msgid "Pay quickly and securely via FastShift Wallet."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:50
+msgid "FastShift Wallet REST vPOS integration with Bearer token authentication, UUID order registration, and live order status verification."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:66
+msgid "Test / Sandbox Credentials (FastShift)"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:68
+msgid "Enter your FastShift sandbox Bearer Token issued by FastShift."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:71
+msgid "Test API Base URL"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:76
+msgid "FastShift test API base URL without trailing slash."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:79
+msgid "Test Bearer Token"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:83
+msgid "Test Authorization Bearer token provided by FastShift. Leave blank after saving to keep existing secret."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:86
+msgid "Live / Production Credentials (FastShift)"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:88
+msgid "Used when Environment is Live. Also supports wp-config.php constant OONAK_AP_FASTSHIFT_LIVE_BEARER_TOKEN."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:91
+msgid "Live API Base URL"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:96
+msgid "Production FastShift API base URL without trailing slash."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:99
+msgid "Live Bearer Token"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:103
+msgid "Production FastShift Authorization Bearer token."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:126
+msgid "FastShift credentials are incomplete. Please check gateway settings."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:129
+msgid "FastShift only supports AMD currency."
+msgstr ""
+
+#. translators: %s: FastShift error detail.
+#: includes/providers/fastshift/class-fastshift-provider.php:152
+#, php-format
+msgid "FastShift order registration failed: %s"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:178
+msgid "FastShift credentials are not configured."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:186
+msgid "Missing FastShift order_number in callback payload."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:192
+msgid "FastShift settles wallet payments immediately and does not use separate pre-auth capture."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:196
+msgid "FastShift Merchant API does not expose an automated refund endpoint; process refunds via your FastShift merchant cabinet."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:207
+msgid "Missing FastShift order_number for status lookup."
+msgstr ""
+
+#. translators: %s: FastShift status check error message.
+#: includes/providers/fastshift/class-fastshift-provider.php:243
+#, php-format
+msgid "FastShift status check failed: %s"
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:250
+msgid "FastShift order_number mismatch in status response."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:260
+msgid "FastShift status response did not include an order status."
+msgstr ""
+
+#. translators: %s: FastShift order UUID.
+#: includes/providers/fastshift/class-fastshift-provider.php:269
+#, php-format
+msgid "FastShift payment completed (Order: %s)."
+msgstr ""
+
+#. translators: %s: FastShift order status.
+#: includes/providers/fastshift/class-fastshift-provider.php:273
+#, php-format
+msgid "FastShift payment status is %s."
+msgstr ""
+
+#. translators: %s: FastShift order status.
+#: includes/providers/fastshift/class-fastshift-provider.php:277
+#, php-format
+msgid "FastShift payment did not complete (status: %s)."
+msgstr ""
+
+#: includes/providers/fastshift/class-fastshift-provider.php:301
+msgid "FastShift credentials are incomplete."
+msgstr ""
+
+#. translators: %s: HTTP transport error message.
+#: includes/providers/fastshift/class-fastshift-provider.php:354
+#, php-format
+msgid "Could not connect to FastShift: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/providers/fastshift/class-fastshift-provider.php:373
+#, php-format
+msgid "Unexpected FastShift response (HTTP %d)."
+msgstr ""
+
+#: includes/providers/idram/class-idram-gateway.php:31
+msgid "URLs to provide to Idram support:"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:52
+msgid "Idram Wallet & Rocket Line"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:53
+msgid "Idram & Rocket Line"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:54
+msgid "Pay instantly with your Idram Wallet or Rocket Line 0% digital credit."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:55
+msgid "Official Idram Merchant API integration supporting Idram Wallet and Rocket Line, two-step RESULT_URL pre-check (EDP_PRECHECK=YES), and timing-safe MD5 EDP_CHECKSUM settlement."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:71
+msgid "Test / Sandbox Credentials (Idram)"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:73
+msgid "Provide your RESULT_URL, SUCCESS_URL, and FAIL_URL (shown in the banner above) to Idram technical support during onboarding."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:76
+msgid "Test Payment Endpoint URL"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:81
+msgid "Idram GetPayment form action URL (https://banking.idram.am/Payment/GetPayment)."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:84
+msgid "Test Merchant IdramID (EDP_REC_ACCOUNT)"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:88
+msgid "Merchant IdramID assigned by Idram for testing (e.g., 100000114)."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:91
+msgid "Test SECRET_KEY"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:95
+msgid "Secret key used for EDP_CHECKSUM verification. Leave blank after saving to keep existing secret."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:98
+msgid "Test Fallback Email (EDP_EMAIL)"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:102
+msgid "Optional email address where Idram sends payment confirmation if RESULT_URL does not reply OK."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:105
+msgid "Live / Production Credentials (Idram)"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:107
+msgid "Used when Environment is switched to Live. Also supports wp-config.php constants (OONAK_AP_IDRAM_LIVE_REC_ACCOUNT, OONAK_AP_IDRAM_LIVE_SECRET_KEY)."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:110
+msgid "Live Payment Endpoint URL"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:115
+msgid "Production Idram GetPayment endpoint URL."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:118
+msgid "Live Merchant IdramID (EDP_REC_ACCOUNT)"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:122
+msgid "Production Merchant IdramID."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:125
+msgid "Live SECRET_KEY"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:129
+msgid "Production Idram SECRET_KEY."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:132
+msgid "Live Fallback Email (EDP_EMAIL)"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:136
+msgid "Optional production fallback confirmation email."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:156
+msgid "Idram credentials are incomplete. Please check gateway settings."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:163
+msgid "Idram only supports AMD currency."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:210
+msgid "Idram credentials are not configured."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:223
+msgid "Idram payment was cancelled or declined."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:234
+msgid "Waiting for Idram server payment confirmation."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:247
+msgid "Incomplete Idram EDP_PRECHECK parameters."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:252
+#: includes/providers/idram/class-idram-provider.php:285
+msgid "Idram EDP_REC_ACCOUNT mismatch."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:262
+msgid "Idram pre-check validated."
+msgstr ""
+
+#. translators: %s: missing Idram callback parameter name.
+#: includes/providers/idram/class-idram-provider.php:276
+#, php-format
+msgid "Missing required Idram confirmation field: %s"
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:290
+msgid "Invalid Idram EDP_CHECKSUM signature."
+msgstr ""
+
+#. translators: %s: Idram transaction ID.
+#: includes/providers/idram/class-idram-provider.php:305
+#, php-format
+msgid "Idram payment confirmed (Trans ID: %s)."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:314
+msgid "Idram settles payments immediately and does not use separate pre-auth capture."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:318
+msgid "Idram Merchant API does not expose an automated refund endpoint; process refunds via your Idram merchant portal."
+msgstr ""
+
+#: includes/providers/idram/class-idram-provider.php:322
+msgid "Idram pushes payment status via RESULT_URL callbacks."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:63
+msgid "Inecobank (vPOS / PG)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:64
+msgid "Bank Card (Inecobank)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:65
+msgid "Pay securely with ArCa, Visa, or Mastercard via Inecobank Payment Gateway."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:66
+msgid "Official Inecobank Payment Gateway (REST v1.3) supporting one-phase sale (register.do), two-phase pre-auth (registerPreAuth.do + deposit.do), reversals (reverse.do), refunds (refund.do), and extended status checks."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:82
+msgid "Test / Sandbox Credentials (Inecobank PG)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:84
+msgid "Enter your Inecobank test API userName and password provided by Inecobank."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:92
+msgid "Inecobank Payment Gateway REST base URL without trailing slash (e.g., https://pg.inecoecom.am/payment/rest)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:95
+msgid "Test API Username (userName)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:99
+msgid "Test merchant API login (up to 30 characters)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:102
+msgid "Test API Password (password)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:109
+msgid "Live / Production Credentials (Inecobank PG)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:111
+msgid "Used when Environment is switched to Live. Also supports wp-config.php constants (OONAK_AP_INECO_LIVE_USERNAME, OONAK_AP_INECO_LIVE_PASSWORD)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:119
+msgid "Production Inecobank REST base URL (default: https://pg.inecoecom.am/payment/rest)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:122
+msgid "Live API Username (userName)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:129
+msgid "Live API Password (password)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:136
+msgid "Inecobank Protocol Options"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:138
+msgid "Configure one-phase sale vs two-phase pre-authorization, payload encoding, and session timeout."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:145
+msgid "One-phase (register.do) charges immediately and supports refund.do. Two-phase (registerPreAuth.do) holds funds for deposit.do capture or reverse.do void."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:156
+msgid "When using Two-Phase Pre-Authorization, optionally auto-call deposit.do when the WooCommerce order status changes."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:164
+msgid "REST Request Encoding"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:168
+msgid "JSON body per Inecobank PG v1.3 docs (switch to form-urlencoded if your terminal uses legacy SmartVista form encoding)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:170
+msgid "JSON (application/json — v1.3 default)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:171
+msgid "Form URL-Encoded (application/x-www-form-urlencoded)"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:213
+msgid "Inecobank credentials are incomplete. Please check gateway settings."
+msgstr ""
+
+#. translators: %s: ISO 4217 currency code.
+#: includes/providers/ineco/class-ineco-provider.php:222
+#, php-format
+msgid "Currency %s is not supported by Inecobank."
+msgstr ""
+
+#. translators: %s: Inecobank error message.
+#: includes/providers/ineco/class-ineco-provider.php:271
+#, php-format
+msgid "Inecobank registration failed: %s"
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:304
+#: includes/providers/ineco/class-ineco-provider.php:562
+msgid "Inecobank credentials are incomplete."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:319
+msgid "Missing Inecobank orderId / orderNumber in return payload."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:335
+msgid "Cannot capture: missing Inecobank orderId (INT_REF)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:396
+msgid "Cannot refund: missing Inecobank orderId (INT_REF)."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:457
+msgid "Missing Inecobank orderId or orderNumber for status lookup."
+msgstr ""
+
+#: includes/providers/ineco/class-ineco-provider.php:517
+msgid "Inecobank status response did not include an orderStatus field."
+msgstr ""
+
+#. translators: %s: HTTP transport error message.
+#: includes/providers/ineco/class-ineco-provider.php:631
+#, php-format
+msgid "Could not connect to Inecobank: %s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/providers/ineco/class-ineco-provider.php:652
+#, php-format
+msgid "Unexpected Inecobank response (HTTP %d)."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:52
+#: includes/providers/telcell/class-telcell-provider.php:53
+msgid "Telcell Wallet"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:54
+msgid "Pay securely with your Telcell Wallet account or mobile app."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:55
+msgid "Official Telcell Wallet WEB v1 integration with PostInvoice signing, Base64 order encoding, and MD5 callback checksum verification."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:71
+msgid "Test / Sandbox Credentials (Telcell Wallet)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:73
+msgid "Provide your Server Callback URL (Callback Link) and Return URL (Redirect Page Link) shown above to Telcell technical support."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:76
+msgid "Test Invoice Endpoint URL"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:81
+msgid "Telcell PostInvoice URL (default: https://telcellmoney.am/invoices)."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:84
+msgid "Test Shop Issuer Email (issuer)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:88
+msgid "Merchant email registered with Telcell for sandbox invoices (e.g., shop@example.am)."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:91
+msgid "Test Shop Key (shop_key)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:95
+msgid "Secret shop key issued by Telcell for MD5 security_code and callback checksum verification."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:98
+msgid "Live / Production Credentials (Telcell Wallet)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:100
+msgid "Used when Environment is switched to Live. Also supports wp-config.php constants (OONAK_AP_TELCELL_LIVE_ISSUER, OONAK_AP_TELCELL_LIVE_SHOP_KEY)."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:103
+msgid "Live Invoice Endpoint URL"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:108
+msgid "Production Telcell PostInvoice endpoint URL."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:111
+msgid "Live Shop Issuer Email (issuer)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:115
+msgid "Production merchant issuer email registered with Telcell."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:118
+msgid "Live Shop Key (shop_key)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:122
+msgid "Production secret shop key issued by Telcell."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:125
+msgid "Telcell Invoice Options"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:127
+msgid "Configure invoice expiration window."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:130
+msgid "Invoice Validity (days)"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:134
+msgid "Number of days the Telcell invoice remains valid for payment (1–30)."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:158
+msgid "Telcell Wallet credentials are incomplete. Please check gateway settings."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:165
+msgid "Telcell Wallet only supports AMD currency."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:228
+msgid "Telcell Wallet credentials are not configured."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:239
+msgid "Waiting for Telcell Wallet payment confirmation."
+msgstr ""
+
+#. translators: %s: missing Telcell callback parameter name.
+#: includes/providers/telcell/class-telcell-provider.php:250
+#, php-format
+msgid "Missing required Telcell callback field: %s"
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:264
+msgid "Invalid Telcell callback checksum."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:283
+msgid "Telcell PAID callback is missing a valid payment amount (sum)."
+msgstr ""
+
+#. translators: 1: Telcell invoice ID, 2: Telcell payment ID.
+#: includes/providers/telcell/class-telcell-provider.php:287
+#, php-format
+msgid "Telcell invoice #%1$s paid (Payment ID: %2$s)."
+msgstr ""
+
+#. translators: %s: Telcell invoice ID.
+#: includes/providers/telcell/class-telcell-provider.php:291
+#, php-format
+msgid "Telcell invoice #%s created and awaiting payment."
+msgstr ""
+
+#. translators: 1: Telcell invoice ID, 2: Telcell status code.
+#: includes/providers/telcell/class-telcell-provider.php:296
+#, php-format
+msgid "Telcell invoice #%1$s status: %2$s."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:319
+msgid "Telcell Wallet settles invoices immediately and does not use separate pre-auth capture."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:323
+msgid "Telcell WEB v1 does not expose a refund API; process refunds via Telcell Business."
+msgstr ""
+
+#: includes/providers/telcell/class-telcell-provider.php:327
+msgid "Telcell Wallet pushes invoice status updates via server Callback Link."
+msgstr ""
+
+#. translators: %s: payment provider name.
+#: includes/woocommerce/class-abstract-gateway.php:37
+#, php-format
+msgid "Oonak — %s"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:106
+msgid "Enable / Disable"
+msgstr ""
+
+#. translators: %s: payment provider name.
+#: includes/woocommerce/class-abstract-gateway.php:109
+#, php-format
+msgid "Enable %s at checkout"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:113
+msgid "Environment"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:117
+msgid "Use Test / Sandbox while verifying with the bank, then switch to Live for real customer charges."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:120
+msgid "Live / Production"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:124
+msgid "Checkout Title"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:128
+msgid "Payment method title displayed to customers during checkout."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:131
+msgid "Checkout Description"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:135
+msgid "Short description shown under the payment method at checkout."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:138
+msgid "Display Provider Logo"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:140
+msgid "Show individual provider logo next to the checkout title"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:144
+msgid "Display Card Network Badges"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:146
+msgid "Show supported card network badges (ArCa, Visa, Mastercard) at checkout"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:150
+msgid "Order Status After Payment"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:154
+msgid "WooCommerce Default sets virtual/downloadable orders to Completed and physical orders to Processing."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:156
+msgid "WooCommerce Default (Recommended)"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:157
+msgid "Processing"
+msgstr ""
+
+#. translators: %s: wp-config.php constant name.
+#: includes/woocommerce/class-abstract-gateway.php:167
+#, php-format
+msgid "Defined via %s in wp-config.php."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:195
+msgid "Defined via wp-config.php constant"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:197
+msgid "•••••••••••• (saved — leave blank to keep)"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:204
+msgid "Clear saved secret"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:227
+msgid "Live Ready"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:227
+msgid "Test Ready"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:227
+msgid "Credentials Incomplete"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:227
+msgid "Return / BACKREF URL:"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:227
+msgid "Server Callback / Notification URL:"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:268
+msgid "Order not found. Please try again."
+msgstr ""
+
+#. translators: 1: store site name, 2: WooCommerce order number.
+#: includes/woocommerce/class-abstract-gateway.php:285
+#, php-format
+msgid "Order #%2$s — %1$s"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:298
+msgid "Unable to start payment with the bank. Please try again or choose another payment method."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:361
+msgid "This order can no longer be paid."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:369
+msgid "Could not prepare the bank payment form. Please return to checkout and try again."
+msgstr ""
+
+#. translators: %s: payment provider name.
+#: includes/woocommerce/class-abstract-gateway.php:383
+#, php-format
+msgid "Redirecting you securely to %s to complete your payment…"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:387
+msgid "Proceed to Payment Page"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:411
+msgid "Your payment is being confirmed by the payment provider. You will receive an order confirmation shortly."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:417
+msgid "Payment was not completed. Please try again or choose another payment method."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:424
+msgid "Payment could not be verified. Please check your order status or try again."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:490
+msgid "Matching WooCommerce order could not be found."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:520
+msgid "Order pre-check failed (already paid, cancelled, or amount mismatch)."
+msgstr ""
+
+#. translators: 1: payment provider name, 2: current order status.
+#: includes/woocommerce/class-abstract-gateway.php:546
+#, php-format
+msgid "Ignored replayed %1$s settlement callback because order status is %2$s."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:553
+msgid "Order is already closed (refunded or cancelled)."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:565
+#: includes/woocommerce/class-abstract-gateway.php:684
+msgid "Payment amount or currency did not match the order. The order has been placed on hold for review."
+msgstr ""
+
+#. translators: 1: payment provider name, 2: gateway status message.
+#: includes/woocommerce/class-abstract-gateway.php:603
+#, php-format
+msgid "%1$s payment status is pending: %2$s"
+msgstr ""
+
+#. translators: 1: payment provider name, 2: gateway status message.
+#: includes/woocommerce/class-abstract-gateway.php:607
+#, php-format
+msgid "%1$s reported transaction refunded: %2$s"
+msgstr ""
+
+#. translators: 1: payment provider name, 2: gateway status message.
+#: includes/woocommerce/class-abstract-gateway.php:610
+#, php-format
+msgid "%1$s reported duplicate transaction: %2$s"
+msgstr ""
+
+#. translators: 1: payment provider name, 2: gateway error message.
+#: includes/woocommerce/class-abstract-gateway.php:614
+#, php-format
+msgid "%1$s payment failed: %2$s"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:653
+#: includes/woocommerce/class-abstract-gateway.php:863
+msgid "No gateway transaction found for this order."
+msgstr ""
+
+#. translators: 1: provider name, 2: expected amount, 3: expected currency, 4: received amount, 5: received currency.
+#: includes/woocommerce/class-abstract-gateway.php:762
+#, php-format
+msgid "%1$s payment verification mismatch: expected %2$s %3$s, received %4$s %5$s. Order placed on hold for manual review."
+msgstr ""
+
+#. translators: 1: payment provider name, 2: RRN reference, 3: approval code, 4: internal reference or gateway order ID.
+#: includes/woocommerce/class-abstract-gateway.php:823
+#, php-format
+msgid "%1$s payment completed. RRN: %2$s | Approval: %3$s | Ref: %4$s"
+msgstr ""
+
+#. translators: 1: payment provider name, 2: RRN reference, 3: approval code, 4: internal reference.
+#: includes/woocommerce/class-abstract-gateway.php:836
+#, php-format
+msgid "%1$s pre-authorization approved (funds held, awaiting capture). RRN: %2$s | Approval: %3$s | INT_REF: %4$s"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:872
+msgid "This order has already been captured."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:881
+msgid "Only pre-authorized (held) transactions can be captured."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:890
+msgid "Capture amount must be greater than zero."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:902
+msgid "Capture amount cannot exceed the authorized amount."
+msgstr ""
+
+#. translators: 1: payment provider name, 2: captured amount, 3: currency code, 4: RRN reference.
+#: includes/woocommerce/class-abstract-gateway.php:942
+#, php-format
+msgid "%1$s capture (Sales Completion) succeeded for %2$s %3$s. RRN: %4$s"
+msgstr ""
+
+#. translators: 1: payment provider name, 2: gateway error message.
+#: includes/woocommerce/class-abstract-gateway.php:946
+#, php-format
+msgid "%1$s capture failed: %2$s"
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:967
+msgid "No original gateway transaction found for this order."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:972
+msgid "This transaction is not in a refundable state."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:976
+msgid "Refund amount must be greater than zero."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:984
+msgid "This transaction has already been fully refunded."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:998
+msgid "Cannot compute cross-currency refund amount."
+msgstr ""
+
+#. translators: 1: requested refund amount, 2: remaining refundable balance, 3: currency code.
+#: includes/woocommerce/class-abstract-gateway.php:1009
+#, php-format
+msgid "Requested refund amount (%1$s %3$s) exceeds the remaining refundable balance (%2$s %3$s)."
+msgstr ""
+
+#: includes/woocommerce/class-abstract-gateway.php:1026
+msgid "Partial refunds are not supported on an uncaptured pre-authorization. Capture the desired amount or refund the full hold to reverse it."
+msgstr ""
+
+#. translators: 1: payment provider name, 2: refunded amount, 3: currency code, 4: RRN reference.
+#: includes/woocommerce/class-abstract-gateway.php:1067
+#, php-format
+msgid "%1$s refund/reversal succeeded for %2$s %3$s. RRN: %4$s"
+msgstr ""
+
+#. translators: 1: payment provider name, 2: gateway error message.
+#: includes/woocommerce/class-abstract-gateway.php:1072
+#, php-format
+msgid "%1$s refund/reversal failed: %2$s"
+msgstr ""
+
+#: assets/js/blocks-checkout.js:114
+msgid "TEST / SANDBOX MODE ENABLED — No real funds will be charged."
+msgstr ""

@@ -1,0 +1,25 @@
+{
+	"name": "oonak/oonak-armenian-payments",
+	"description": "Universal Armenian payment gateways plugin for WooCommerce (ACBA Bank WAY4 e-Gateway and extensible provider architecture).",
+	"homepage": "https://oonak.ai",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"squizlabs/php_codesniffer": "^3.10",
+		"wp-coding-standards/wpcs": "^3.1",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+	},
+	"scripts": {
+		"test": "php tests/run-tests.php",
+		"lint": "phpcs --standard=phpcs.xml.dist",
+		"lint:fix": "phpcbf --standard=phpcs.xml.dist"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	}
+}

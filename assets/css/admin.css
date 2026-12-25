@@ -1,0 +1,642 @@
+/* Oonak Armenian Payments — Modern OonaTools Admin UI (Slate + Fintech Emerald) */
+
+.oonak-ap-wrap {
+	max-width: 1280px;
+	margin-top: 16px;
+	color: #0f172a;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Primary & Secondary Buttons — override WooCommerce pink/purple accent */
+.oonak-ap-wrap .button,
+.oonak-ap-metabox .button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	min-height: 36px;
+	padding: 0 14px;
+	border-radius: 8px;
+	border: 1px solid #cbd5e1;
+	background: #ffffff;
+	color: #1e293b;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1;
+	text-decoration: none;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+	transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+	cursor: pointer;
+}
+
+.oonak-ap-wrap .button:hover,
+.oonak-ap-wrap .button:focus,
+.oonak-ap-metabox .button:hover,
+.oonak-ap-metabox .button:focus {
+	background: #f8fafc;
+	border-color: #94a3b8;
+	color: #0f172a;
+	box-shadow: 0 2px 6px rgba(15, 23, 42, 0.07);
+}
+
+.oonak-ap-wrap .button-small,
+.oonak-ap-metabox .button-small {
+	min-height: 28px;
+	padding: 0 10px;
+	font-size: 12px;
+	border-radius: 6px;
+}
+
+.oonak-ap-wrap .button-primary,
+.oonak-ap-wrap .button.button-primary,
+.oonak-ap-metabox .button-primary,
+.oonak-ap-metabox .button.button-primary,
+.woocommerce-page form:has(.oonak-ap-settings-banner) .button-primary,
+.woocommerce-page form:has(.oonak-ap-settings-banner) .woocommerce-save-button {
+	background: #059669 !important;
+	border-color: #059669 !important;
+	color: #ffffff !important;
+	border-radius: 8px;
+	min-height: 36px;
+	padding: 0 16px;
+	font-weight: 600;
+	text-shadow: none !important;
+	box-shadow: 0 1px 2px rgba(5, 150, 105, 0.25) !important;
+}
+
+.oonak-ap-wrap .button-primary:hover,
+.oonak-ap-wrap .button.button-primary:hover,
+.oonak-ap-metabox .button-primary:hover,
+.oonak-ap-metabox .button.button-primary:hover,
+.woocommerce-page form:has(.oonak-ap-settings-banner) .button-primary:hover,
+.woocommerce-page form:has(.oonak-ap-settings-banner) .woocommerce-save-button:hover {
+	background: #047857 !important;
+	border-color: #047857 !important;
+	color: #ffffff !important;
+	box-shadow: 0 4px 12px rgba(5, 150, 105, 0.28) !important;
+	transform: translateY(-1px);
+}
+
+.oonak-ap-wrap .button-primary:focus,
+.oonak-ap-metabox .button-primary:focus,
+.woocommerce-page form:has(.oonak-ap-settings-banner) .button-primary:focus {
+	background: #047857 !important;
+	border-color: #047857 !important;
+	box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.22) !important;
+}
+
+.oonak-ap-wrap .button-primary:active,
+.oonak-ap-metabox .button-primary:active {
+	background: #065f46 !important;
+	border-color: #065f46 !important;
+	transform: translateY(0);
+}
+
+/* Top Header Card */
+.oonak-ap-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	padding: 20px 24px;
+	margin-bottom: 18px;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.oonak-ap-header h1 {
+	margin: 0 0 4px !important;
+	padding: 0 !important;
+	font-size: 21px !important;
+	font-weight: 700 !important;
+	color: #0f172a;
+	letter-spacing: -0.01em;
+}
+
+.oonak-ap-header .description {
+	margin: 0;
+	color: #64748b;
+	font-size: 13.5px;
+}
+
+.oonak-ap-header__stats {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.oonak-ap-stat-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 11px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	background: #f1f5f9;
+	color: #334155;
+	border: 1px solid #e2e8f0;
+}
+
+.oonak-ap-stat-pill--active {
+	background: #ecfdf5;
+	color: #047857;
+	border-color: #a7f3d0;
+}
+
+.oonak-ap-version {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 2px 9px;
+	font-size: 12px;
+	font-weight: 600;
+	vertical-align: middle;
+	background: #ecfdf5;
+	color: #047857;
+	border: 1px solid #a7f3d0;
+	border-radius: 999px;
+}
+
+/* Modern Navigation Tabs */
+.oonak-ap-wrap .nav-tab-wrapper,
+.oonak-ap-wrap .woo-nav-tab-wrapper {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px !important;
+	margin: 0 0 20px !important;
+	background: #f1f5f9;
+	border: 1px solid #e2e8f0 !important;
+	border-radius: 10px;
+	width: fit-content;
+	max-width: 100%;
+	flex-wrap: wrap;
+}
+
+.oonak-ap-wrap .nav-tab {
+	float: none;
+	margin: 0 !important;
+	padding: 8px 16px !important;
+	border: 1px solid transparent !important;
+	border-radius: 7px;
+	background: transparent !important;
+	color: #475569 !important;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-decoration: none;
+	transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.oonak-ap-wrap .nav-tab:hover {
+	color: #0f172a !important;
+	background: rgba(255, 255, 255, 0.65) !important;
+}
+
+.oonak-ap-wrap .nav-tab-active,
+.oonak-ap-wrap .nav-tab-active:hover {
+	background: #ffffff !important;
+	color: #0f172a !important;
+	border-color: #e2e8f0 !important;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.oonak-ap-tab-content {
+	margin-top: 0;
+}
+
+/* Payment Gateway Cards Grid */
+.oonak-ap-gateway-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+	gap: 18px;
+}
+
+.oonak-ap-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-top: 3px solid var(--oonak-brand, #059669);
+	border-radius: 12px;
+	padding: 20px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+	transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.oonak-ap-card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.1);
+	border-color: #cbd5e1;
+	border-top-color: var(--oonak-brand, #059669);
+}
+
+.oonak-ap-card--roadmap {
+	opacity: 0.84;
+	border-top-style: dashed;
+}
+
+.oonak-ap-card__top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 14px;
+	min-height: 40px;
+}
+
+.oonak-ap-card__logo-wrap {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 40px;
+	padding: 6px 10px;
+	background: #f8fafc;
+	border: 1px solid #f1f5f9;
+	border-radius: 8px;
+	box-sizing: border-box;
+}
+
+.oonak-ap-card__logo {
+	height: 24px;
+	width: auto;
+	max-width: 148px;
+	object-fit: contain;
+	display: block;
+}
+
+.oonak-ap-card__logo-fallback {
+	font-size: 13px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.oonak-ap-card__pills {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+}
+
+.oonak-ap-card__title {
+	margin: 0 0 6px !important;
+	padding: 0 !important;
+	font-size: 16px !important;
+	font-weight: 700 !important;
+	color: #0f172a;
+	letter-spacing: -0.01em;
+}
+
+.oonak-ap-card__desc {
+	margin: 0 0 16px;
+	color: #475569;
+	font-size: 13px;
+	line-height: 1.55;
+	flex: 1;
+}
+
+.oonak-ap-card__meta {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	flex-wrap: wrap;
+	padding: 12px 0;
+	border-top: 1px solid #f1f5f9;
+	border-bottom: 1px solid #f1f5f9;
+	font-size: 12px;
+	color: #64748b;
+}
+
+.oonak-ap-card__currencies {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	flex-wrap: wrap;
+}
+
+.oonak-ap-currency-chip {
+	display: inline-block;
+	padding: 2px 7px;
+	font-size: 11px;
+	font-weight: 600;
+	color: #334155;
+	background: #f1f5f9;
+	border: 1px solid #e2e8f0;
+	border-radius: 5px;
+	letter-spacing: 0.02em;
+}
+
+.oonak-ap-card__badges {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+}
+
+.oonak-ap-card__badges img {
+	height: 20px;
+	width: 32px;
+	object-fit: contain;
+	border-radius: 3px;
+}
+
+.oonak-ap-card__footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-top: 16px;
+}
+
+.oonak-ap-gateway-id {
+	font-size: 11px;
+	color: #64748b;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	padding: 3px 7px;
+	border-radius: 6px;
+}
+
+/* Status Pills */
+.oonak-ap-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.4;
+	background: #f1f5f9;
+	color: #334155;
+	border: 1px solid #e2e8f0;
+}
+
+.oonak-ap-pill--enabled,
+.oonak-ap-pill--live,
+.oonak-ap-pill--status-completed {
+	background: #ecfdf5;
+	color: #047857;
+	border-color: #a7f3d0;
+}
+
+.oonak-ap-pill--test,
+.oonak-ap-pill--setup,
+.oonak-ap-pill--status-authorized,
+.oonak-ap-pill--status-pending {
+	background: #fffbeb;
+	color: #b45309;
+	border-color: #fde68a;
+}
+
+.oonak-ap-pill--configured,
+.oonak-ap-pill--status-refunded,
+.oonak-ap-pill--status-partially_refunded {
+	background: #eff6ff;
+	color: #1d4ed8;
+	border-color: #bfdbfe;
+}
+
+.oonak-ap-pill--status-failed,
+.oonak-ap-pill--status-cancelled,
+.oonak-ap-pill--status-mismatch {
+	background: #fef2f2;
+	color: #b91c1c;
+	border-color: #fecaca;
+}
+
+.oonak-ap-pill--roadmap {
+	background: #f8fafc;
+	color: #64748b;
+	border-color: #e2e8f0;
+}
+
+/* Settings & Diagnostics Cards */
+.oonak-ap-settings-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 20px 24px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.oonak-ap-settings-card .form-table th {
+	color: #0f172a;
+	font-weight: 600;
+}
+
+.oonak-ap-settings-card .submit {
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+
+.oonak-ap-diag-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+	gap: 18px;
+	margin-bottom: 18px;
+}
+
+.oonak-ap-diag-card {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 20px 22px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.oonak-ap-diag-card h2 {
+	margin: 0 0 10px;
+	font-size: 15px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.oonak-ap-diag-card--full {
+	margin-top: 4px;
+}
+
+.oonak-ap-diag-card table.widefat {
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: none;
+}
+
+.oonak-ap-ip-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 14px 0;
+	flex-wrap: wrap;
+}
+
+.oonak-ap-ip-result {
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.oonak-ap-ip-result.is-success code {
+	font-size: 14px;
+	padding: 4px 10px;
+	background: #ecfdf5;
+	color: #047857;
+	border: 1px solid #a7f3d0;
+	border-radius: 6px;
+}
+
+.oonak-ap-ip-result.is-error {
+	color: #b91c1c;
+}
+
+.oonak-ap-copyable {
+	display: inline-block;
+	max-width: 420px;
+	word-break: break-all;
+	vertical-align: middle;
+	padding: 2px 6px;
+	border-radius: 5px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+}
+
+/* Individual Gateway Settings Banner */
+.oonak-ap-settings-banner {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 16px 20px;
+	margin: 12px 0 20px;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-left: 4px solid #059669;
+	border-radius: 10px;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.oonak-ap-settings-banner img {
+	height: 30px;
+	width: auto;
+	max-width: 140px;
+	object-fit: contain;
+}
+
+.oonak-ap-settings-banner h2 {
+	margin: 0 0 6px;
+	color: #0f172a;
+}
+
+/* Order Metabox */
+.oonak-ap-metabox__brand {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #f1f5f9;
+}
+
+.oonak-ap-metabox__brand img {
+	height: 20px;
+	width: auto;
+}
+
+.oonak-ap-metabox__list {
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 6px 10px;
+	margin: 0 0 12px;
+	font-size: 12px;
+}
+
+.oonak-ap-metabox__list dt {
+	font-weight: 600;
+	color: #475569;
+}
+
+.oonak-ap-metabox__list dd {
+	margin: 0;
+	word-break: break-all;
+}
+
+.oonak-ap-metabox__capture {
+	padding: 10px 0;
+	border-top: 1px solid #f1f5f9;
+}
+
+.oonak-ap-capture-status,
+.oonak-ap-status-result {
+	margin-top: 8px;
+	font-size: 12px;
+}
+
+.oonak-ap-capture-status.is-success,
+.oonak-ap-status-result.is-success {
+	color: #047857;
+}
+
+.oonak-ap-capture-status.is-error,
+.oonak-ap-status-result.is-error {
+	color: #b91c1c;
+}
+
+.oonak-ap-metabox__history {
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid #f1f5f9;
+	font-size: 12px;
+}
+
+.oonak-ap-metabox__history ul {
+	margin: 6px 0 0;
+	padding-left: 16px;
+}
+
+.oonak-ap-metabox__history li {
+	margin-bottom: 4px;
+}
+
+/* Transactions List Table polish */
+.oonak-ap-wrap .wp-list-table {
+	border: 1px solid #e2e8f0;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.oonak-ap-wrap .tablenav select,
+.oonak-ap-wrap .search-box input[type="search"] {
+	border: 1px solid #cbd5e1;
+	border-radius: 7px;
+	min-height: 34px;
+}
+
+/* Prevent WooCommerce 40x40 rounded avatar clipping on horizontal Oonak provider logos */
+.settings-payment-gateways__list .woocommerce-list__item-image:has(img[src*="oonak-armenian-payments"]) {
+	width: auto !important;
+	max-width: 116px !important;
+	height: auto !important;
+	max-height: 40px !important;
+	border-radius: 0 !important;
+	overflow: visible !important;
+}
+
+.settings-payment-gateways__list img.woocommerce-list__item-image[src*="oonak-armenian-payments"],
+.settings-payment-gateways__list .woocommerce-list__item-before img[src*="oonak-armenian-payments"] {
+	width: 104px !important;
+	max-width: 104px !important;
+	height: 32px !important;
+	max-height: 32px !important;
+	object-fit: contain !important;
+	object-position: center !important;
+	border-radius: 0 !important;
+	padding: 2px 4px;
+	box-sizing: border-box;
+	background: transparent !important;
+}
